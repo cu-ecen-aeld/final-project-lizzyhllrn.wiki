@@ -14,7 +14,8 @@ The target build system will be buildroot for both the client and the server
 * [OpenCV](https://opencv.org/)  - for motion detection
 
 # Previously Discussed Content
-* aesdsocket will serve as the basis for the server app
+* custom Linux images using buildroot
+* socket applications
 
 # New Content
 * buildroot for RaspberryPi 4
@@ -32,5 +33,4 @@ Buildroot Repository will be hosted at: https://github.com/cu-ecen-aeld/final-pr
 Application code will be hosted in in a repository at: https://github.com/cu-ecen-aeld/assignments-3-and-later-lizzyhllrn
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
-
+[Schedule](https://github.com/users/lizzyhllrn/projects/1/views/1?groupedBy%5BcolumnId%5D=65367320)
