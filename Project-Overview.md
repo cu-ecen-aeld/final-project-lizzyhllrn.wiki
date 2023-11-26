@@ -11,7 +11,8 @@ The target build system will be buildroot for both the client and the server
 * C920x Pro Logitech Camera
 
 # Open Source Projects Used
-* [OpenCV](https://opencv.org/)  - for motion detection
+* [OpenCV](https://opencv.org/)  - for image processing
+** [motion tracking with OpenCV](https://gist.github.com/six519/6d2beee53038ebe8abd98063abfdad86)
 
 # Previously Discussed Content
 * custom Linux images using buildroot
