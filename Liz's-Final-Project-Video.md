@@ -12,9 +12,13 @@ See <TODO: insert link to video>
 The video demonstrates:
 
 System set-up
+
 Initialization of RPi4
+
 Motion detection
+
 Connection of client
+
 Reception of motion log
 
 # Challenges
@@ -33,5 +37,3 @@ The most important topics I learned from this project were:
 
 - Environment set up is key. If I had spend some more time thinking about my development environment on my PC vs. was buildroot was seeing, I would have been able to track down my dependent library issue a lot sooner. 
 
-...
-Footer
