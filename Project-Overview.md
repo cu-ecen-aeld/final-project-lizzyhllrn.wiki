@@ -1,6 +1,7 @@
 # Overview
-The goal of this project is to detect motion in a specific area of interest from a camera stream and notify a client of detected motion via a socket connection. The camera will be connected to the RaspberryPi. When the client connects, it will send information about the area of interest to the RaspberryPi server. When motion is detected in the area of interest, the server will alert that client that movement is detected. 
-![image](https://github.com/cu-ecen-aeld/final-project-lizzyhllrn/assets/80609206/7c01ddcc-ed58-487c-9e2e-1f932524cf49)
+The goal of this project is to detect motion via usb camera and log the times when motion has started or stopped. A client can connect to the camera server via LAN and receive the log of motion. The camera will be connected to the RaspberryPi. The camera is continually looking for motion and logs every motion event. When the client connects, it will receive the information the camera has logged 
+
+![image](https://github.com/cu-ecen-aeld/final-project-lizzyhllrn/assets/80609206/1bff4282-37d2-4a1a-944d-00c0075cf047)
 
 
 # Target Build System
@@ -17,10 +18,12 @@ The target build system will be buildroot for both the client and the server
 # Previously Discussed Content
 * custom Linux images using buildroot
 * socket applications
+* initialization scripts
+* threads & synchronization 
 
 # New Content
 * buildroot for RaspberryPi 4
-* Linux networking
+* NTP for buildroot
 * motion detection using OpenCV
 
 # Shared Material
