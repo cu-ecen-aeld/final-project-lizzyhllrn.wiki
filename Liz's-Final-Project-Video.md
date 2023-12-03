@@ -7,19 +7,14 @@ I completed this project solo. All work referenced in [Project Overview](https:/
 - Configuring buildroot to enable OpenCV and NTP (for accurate timestamping)
 
 # Video Outline
-See <TODO: insert link to video>
+(https://drive.google.com/drive/folders/1nOYWEpSTqovJCjA_dssjtEDOkIspE9AB?usp=sharing)
 
 The video demonstrates:
-
-System set-up
-
-Initialization of RPi4
-
-Motion detection
-
-Connection of client
-
-Reception of motion log
+- System set-up
+- Initialization of RPi4
+- Motion detection
+- Connection of client
+- Reception of motion log
 
 # Challenges
 My most difficult challenge when implementing this project were:
