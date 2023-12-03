@@ -7,7 +7,7 @@ I completed this project solo. All work referenced in [Project Overview](https:/
 - Configuring buildroot to enable OpenCV and NTP (for accurate timestamping)
 
 # Video Outline
-(https://drive.google.com/drive/folders/1nOYWEpSTqovJCjA_dssjtEDOkIspE9AB?usp=sharing)
+[Video here](https://drive.google.com/drive/folders/1nOYWEpSTqovJCjA_dssjtEDOkIspE9AB?usp=sharing)
 
 The video demonstrates:
 - System set-up
